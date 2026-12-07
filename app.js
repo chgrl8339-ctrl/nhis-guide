@@ -480,14 +480,15 @@
     root.setAttribute("dir", state.lang === "ur" ? "rtl" : "ltr");
     var t = T[state.lang] || T.mn;
     var html = "";
-    html += '<div class="lang-bar">';
+    html += '<div class="topbar">';
+    html += '<a class="fb-badge" href="' + esc(t.badgeUrl) + '" target="_blank" rel="noopener">' + esc(t.badge) + '</a>';
+    html += '<div class="lang-switch">';
     LANGS.forEach(function (l) {
       html += '<button class="lang-btn' + (state.lang === l.code ? " active" : "") + '" data-lang="' + l.code + '">' + esc(l.label) + '</button>';
     });
-    html += '</div>';
+    html += '</div></div>';
 
     html += '<div class="hero">';
-    html += '<a class="badge" href="' + esc(t.badgeUrl) + '" target="_blank" rel="noopener">' + esc(t.badge) + '</a>';
     html += '<h1>' + esc(t.title) + '</h1>';
     html += '<p>' + esc(t.sub) + '</p>';
     html += '</div>';
