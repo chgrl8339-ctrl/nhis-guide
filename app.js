@@ -487,7 +487,6 @@
     html += '</div>';
 
     html += '<div class="hero">';
-    html += '<a class="badge" href="' + esc(t.badgeUrl) + '" target="_blank" rel="noopener">' + esc(t.badge) + '</a>';
     html += '<h1>' + esc(t.title) + '</h1>';
     html += '<p>' + esc(t.sub) + '</p>';
     html += '</div>';
