@@ -59,7 +59,7 @@
       s3ValidTitle: "⏳ Бичиг баримтын хүчинтэй хугацаа",
       s3ValidBody: "• БНСУ-д олгосон баримт бичиг: олгогдсон өдрөөс хойш 3 сар\n• Монгол Улсад олгосон баримт бичиг: олгогдсон эсвэл ГХЯ·Апостиль баталгаажсан өдрөөс хойш 9 сар\n※ Эцэг эх–хүүхдийн холбоог батлах баримт бичигт хүчинтэй хугацааны хязгаар байхгүй.",
       footerTitle: "다온행정사 (DAON 행정사)",
-      footerDesc: "БНСУ-ын виз, цагаачлал болон захиргааны эрх зүйн зөвлөгөө (Эрүүл мэндийн даатгал, 세대합가, 외국어번역행정사 орчуулгын баталгаа)",
+      footerDesc: "БНСУ-ын виз, цагаачлал болон захиргааны эрх зүйн зөвлөгөө",
       footerPhones: "📞 Солонгос: 010-7501-1345 / 010-8676-3388 · Монгол: 7255-1345 / 7212-0021",
       footerBtn: "Facebook хуудас руу орох →"
     },
@@ -110,7 +110,7 @@
       s3ValidTitle: "⏳ Document Validity Period",
       s3ValidBody: "• Documents issued in Korea: 3 months from issue date\n• Documents issued overseas: 9 months from issue date or MOFA/Apostille certification date\n※ Parent-child relationship documents have no expiration limit.",
       footerTitle: "DAON Visa & Immigration Korea · 다온행정사",
-      footerDesc: "Need help with NHIS family combination, translation certification, or visa extension with arrears? Contact us:",
+      footerDesc: "Korea Visa, Immigration & Administrative Legal Consultation",
       footerPhones: "📞 010-7501-1345 / 010-8676-3388 · 7255-1345 / 7212-0021",
       footerBtn: "Visit Facebook Page →"
     },
@@ -161,7 +161,7 @@
       s3ValidTitle: "⏳ 서류 유효기간",
       s3ValidBody: "• 국내 발급 서류: 발급일로부터 3개월 이내\n• 국외 발급 서류: 발급일 또는 외교부·아포스티유 확인일로부터 9개월 이내\n※ 부모-자녀 관계 확인 서류는 유효기간 제한이 없습니다.",
       footerTitle: "다온행정사 (DAON 행정사)",
-      footerDesc: "건강보험 세대합가, 외국어번역행정사 번역확인증명서, 체납 비자연장 상담은 아래로 문의하세요.",
+      footerDesc: "대한민국 비자·체류·출입국 행정 전문 상담",
       footerPhones: "📞 010-7501-1345 / 010-8676-3388 · 7255-1345 / 7212-0021",
       footerBtn: "페이스북 페이지 바로가기 →"
     },
@@ -212,7 +212,7 @@
       s3ValidTitle: "⏳ Thời hạn hiệu lực giấy tờ",
       s3ValidBody: "• Giấy tờ cấp tại Hàn Quốc: 3 tháng\n• Giấy tờ cấp ở nước ngoài: 9 tháng kể từ ngày cấp hoặc ngày xác nhận Ngoại giao/Apostille\n※ Giấy tờ chứng minh quan hệ cha mẹ - con cái không giới hạn thời hạn.",
       footerTitle: "다온행정사 · DAON Visa & Immigration Korea",
-      footerDesc: "Tư vấn gộp hộ bảo hiểm, dịch thuật công chứng hành chính sư & gia hạn visa:",
+      footerDesc: "Tư vấn Visa, Cư trú & Pháp lý Hành chính Hàn Quốc",
       footerPhones: "📞 010-7501-1345 / 010-8676-3388 · 7255-1345 / 7212-0021",
       footerBtn: "Truy cập trang Facebook →"
     },
@@ -263,7 +263,7 @@
       s3ValidTitle: "⏳ Срок действия документов",
       s3ValidBody: "• Выданные в Корее: 3 месяца\n• Выданные за рубежом: 9 месяцев с даты выдачи или Апостиля/МИД\n※ Документы о родстве «родитель–ребёнок» бессрочны.",
       footerTitle: "다온행정사 · DAON Visa & Immigration Korea",
-      footerDesc: "Консультации по NHIS, объединению семьи, нотариальному переводу и продлению виз:",
+      footerDesc: "Консультации по визам, пребыванию и административному праву Кореи",
       footerPhones: "📞 010-7501-1345 / 010-8676-3388 · 7255-1345 / 7212-0021",
       footerBtn: "Перейти на страницу Facebook →"
     },
@@ -313,7 +313,7 @@
       s3ValidTitle: "⏳ စာရွက်စာတမ်း သက်တမ်း",
       s3ValidBody: "• ကိုရီးယားထုတ် စာရွက်: ၃ လ\n• ပြည်ပထုတ် စာရွက်: ၉ လ\n※ မိဘ-သားသမီး ဆက်နွယ်မှု စာရွက်စာတမ်း သက်တမ်းကန့်သတ်ချက် မရှိပါ။",
       footerTitle: "다온행정사 · DAON Visa & Immigration Korea",
-      footerDesc: "ကျန်းမာရေးအာမခံ၊ မိသားစုပေါင်းစည်းခြင်းနှင့် ဗီဇာသက်တမ်းတိုး ဆွေးနွေးရန်:",
+      footerDesc: "ကိုရီးယား ဗီဇာ၊ နေထိုင်ခွင့်နှင့် အုပ်ချုပ်ရေးဆိုင်ရာ ဥပဒေအကြံပေး",
       footerPhones: "📞 010-7501-1345 / 010-8676-3388 · 7255-1345 / 7212-0021",
       footerBtn: "Facebook စာမျက်နှာသို့ →"
     },
@@ -363,7 +363,7 @@
       s3ValidTitle: "⏳ কাগজপত্রের মেয়াদ",
       s3ValidBody: "• কোরিয়া থেকে ইস্যুকৃত: ৩ মাস\n• বিদেশ থেকে ইস্যুকৃত: ৯ মাস\n※ পিতা-মাতা ও সন্তানের সম্পর্কের কাগজপত্রের কোনো মেয়াদসীমা নেই।",
       footerTitle: "다온행정사 · DAON Visa & Immigration Korea",
-      footerDesc: "স্বাস্থ্য বীমা ও ভিসা পরামর্শের জন্য যোগাযোগ করুন:",
+      footerDesc: "কোরিয়া ভিসা, বসবাস ও প্রশাসনিক আইন পরামর্শ",
       footerPhones: "📞 010-7501-1345 / 010-8676-3388 · 7255-1345 / 7212-0021",
       footerBtn: "Facebook পেজ দেখুন →"
     },
@@ -414,7 +414,7 @@
       s3ValidTitle: "⏳ Hujjatlarning amal qilish muddati",
       s3ValidBody: "• Koreyada berilgan hujjatlar: 3 oy\n• Chet elda berilgan hujjatlar: 9 oy\n※ Ota-ona va bola munosabatini tasdiqlovchi hujjatlarda muddat cheklovi yoʻq.",
       footerTitle: "다온행정사 · DAON Visa & Immigration Korea",
-      footerDesc: "Tibbiy sugʻurta, oilani birlashtirish, notarial tarjima va viza uzaytirish boʻyicha maslahatlar:",
+      footerDesc: "Koreya vizasi, yashash huquqi va maʼmuriy huquqiy maslahatlar",
       footerPhones: "📞 010-7501-1345 / 010-8676-3388 · 7255-1345 / 7212-0021",
       footerBtn: "Facebook sahifasiga oʻtish →"
     },
@@ -464,7 +464,7 @@
       s3ValidTitle: "⏳ دستاویزات کی میعاد",
       s3ValidBody: "• کوریا سے جاری شدہ: 3 ماہ\n• بیرون ملک سے جاری شدہ: 9 ماہ\n※ والدین اور بچوں کے رشتے کی دستاویزات کی کوئی میعاد نہیں ہے۔",
       footerTitle: "다온행정사 · DAON Visa & Immigration Korea",
-      footerDesc: "ہیلتھ انشورنس، فیملی رجسٹریشن اور ویزا توسیع کے مشورے کے لیے رابطہ کریں:",
+      footerDesc: "کوریا ویزا، رہائش اور انتظامی قانونی مشاورت",
       footerPhones: "📞 010-7501-1345 / 010-8676-3388 · 7255-1345 / 7212-0021",
       footerBtn: "Facebook صفحہ دیکھیں →"
     }
