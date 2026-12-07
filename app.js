@@ -100,7 +100,7 @@
       s2AutoTitle: "💳 Direct Debit & Refund Account Registration",
       s2AutoBody: "• Direct Debit: Automatic withdrawal on the due date (200 KRW/month discount for local subscribers).\n• Refund Account: Any overpayments are refunded straight to your bank account.\n• How to apply: nhis.or.kr, The건강보험 app, call 1577-1000 (Ext. 7), or visit an NHIS branch.",
       s3Title: "👨‍👩‍👧‍👦 Family Household Combination & Document Rules",
-      s3Elig: "• Eligible family: Legal spouse and minor children (under age 19).\n• Address requirement: Must share the exact same registered address in Korea.",
+      s3Elig: "• Eligible family: Legal spouse and minor children (under age 19).\n• Address requirement: Must share the exact same registered address in Korea.\n• Note: Local household combination (세대합가) is legally separate from employee dependent status (피부양자).",
       s3StepsTitle: "📄 3-Step Rule for Overseas Family Documents",
       s3Steps: [
         "Step 1 · Issue: Obtain official government documents proving family relationship, marriage, or divorce (with at least 2 identifiers: name, DOB, photo, national ID).",
@@ -151,7 +151,7 @@
       s2AutoTitle: "💳 자동이체 · 환급 사전계좌 신청 안내",
       s2AutoBody: "• 자동이체: 지정 계좌·카드로 매월 자동 출금(지역가입자 월 200원 감액 혜택).\n• 환급사전계좌: 과오납 등 환급금 발생 시 등록 계좌로 즉시 입금.\n• 신청 방법: 공단 홈페이지(nhis.or.kr), The건강보험 앱, 고객센터 1577-1000(외국어 7번), 지사 방문.",
       s3Title: "👨‍👩‍👧‍👦 가족 인정(세대합가) 및 서류제출 기준",
-      s3Elig: "• 동일세대 인정 범위: 법률상 배우자 및 만 19세 미만 미성년 자녀.\n• 거주지 요건: 국내 체류지(거소지)가 세대주와 동일해야 합니다.",
+      s3Elig: "• 동일세대 인정 범위: 법률상 배우자 및 만 19세 미만 미성년 자녀.\n• 거주지 요건: 국내 체류지(거소지)가 세대주와 동일해야 합니다.\n• 유의사항: 지역가입자의 세대합가와 직장가입자의 피부양자는 별개의 제도입니다.",
       s3StepsTitle: "📄 해외 가족관계서류 3단계 준비 절차",
       s3Steps: [
         "1단계 · 서류 발급: 본국 정부기관에서 가족관계·혼인·이혼 사실을 증명하는 서류 발급 (성명·생년월일·사진·신분번호 등 인적사항 2개 이상 기재).",
@@ -160,7 +160,7 @@
       ],
       s3ValidTitle: "⏳ 서류 유효기간",
       s3ValidBody: "• 국내 발급 서류: 발급일로부터 3개월 이내\n• 국외 발급 서류: 발급일 또는 외교부·아포스티유 확인일로부터 9개월 이내\n※ 부모-자녀 관계 확인 서류는 유효기간 제한이 없습니다.",
-      footerTitle: "다온행정사 · Виз ба Хуулийн Зөвлөгөө",
+      footerTitle: "다온행정사 (DAON 행정사)",
       footerDesc: "건강보험 세대합가, 외국어번역행정사 번역확인증명서, 체납 비자연장 상담은 아래로 문의하세요.",
       footerPhones: "📞 010-7501-1345 / 010-8676-3388 · 7255-1345 / 7212-0021",
       footerBtn: "페이스북 페이지 바로가기 →"
@@ -202,7 +202,7 @@
       s2AutoTitle: "💳 Đăng ký trừ tiền tự động & Tài khoản hoàn tiền",
       s2AutoBody: "• Trừ tự động giảm 200 KRW/tháng.\n• Tài khoản hoàn tiền giúp nhận tiền thừa ngay lập tức.\n• Đăng ký qua nhis.or.kr, app The건강보험, 1577-1000 (phím 7) hoặc tại chi nhánh.",
       s3Title: "👨‍👩‍👧‍👦 Gộp hộ gia đình & Quy định giấy tờ",
-      s3Elig: "• Đối tượng: Vợ/chồng và con dưới 19 tuổi có cùng địa chỉ cư trú tại Hàn Quốc.",
+      s3Elig: "• Đối tượng: Vợ/chồng và con dưới 19 tuổi có cùng địa chỉ cư trú tại Hàn Quốc.\n• Lưu ý: Gộp hộ gia đình bảo hiểm khu vực (세대합가) là quy định riêng, khác với người phụ thuộc của người lao động (피부양자).",
       s3StepsTitle: "📄 3 bước chuẩn bị giấy tờ gia đình nước ngoài",
       s3Steps: [
         "Bước 1 · Cấp giấy tờ: Giấy khai sinh/kết hôn/quan hệ gia đình do cơ quan có thẩm quyền cấp.",
@@ -253,7 +253,7 @@
       s2AutoTitle: "💳 Автосписание и счёт для возврата",
       s2AutoBody: "• Автоплатёж даёт скидку 200 вон/мес.\n• Заявление: nhis.or.kr, приложение The건강보험, тел. 1577-1000 (доб. 7) или офис NHIS.",
       s3Title: "👨‍👩‍👧‍👦 Объединение семьи и требования к документам",
-      s3Elig: "• Кто входит: законный супруг(а) и несовершеннолетние дети (до 19 лет) по одному адресу в Корее.",
+      s3Elig: "• Кто входит: законный супруг(а) и несовершеннолетние дети (до 19 лет) по одному адресу в Корее.\n• Примечание: объединение семьи по месту жительства (세대합가) — отдельная процедура от иждивенца работника (피부양자).",
       s3StepsTitle: "📄 3 шага оформления зарубежных документов",
       s3Steps: [
         "Шаг 1 · Получение: свидетельство о браке/рождении с указанием не менее 2 личных данных.",
@@ -303,7 +303,7 @@
       s2AutoTitle: "💳 အလိုအလျောက် ငွေဖြတ်စနစ် (Direct Debit)",
       s2AutoBody: "• လစဉ် ၂၀၀ ဝမ် လျှော့ဈေး ရရှိမည်။ nhis.or.kr, The건강보험 app သို့မဟုတ် 1577-1000 (Ext. 7) မှ လျှောက်ထားနိုင်သည်။",
       s3Title: "👨‍👩‍👧‍👦 မိသားစု စာရွက်စာတမ်း စည်းမျဉ်း",
-      s3Elig: "• အိမ်ထောင်ဖက်နှင့် အသက် ၁၉ နှစ်အောက် ကလေးများ (ကိုရီးယားလိပ်စာ တူညီရမည်)။",
+      s3Elig: "• အိမ်ထောင်ဖက်နှင့် အသက် ၁၉ နှစ်အောက် ကလေးများ (ကိုရီးယားလိပ်စာ တူညီရမည်)။\n• မှတ်ချက်: ဒေသခံအာမခံ မိသားစုပေါင်းစည်းခြင်း (세대합가) သည် ဝန်ထမ်းမှီခိုသူ (피부양자) စည်းမျဉ်းနှင့် မတူညီဘဲ သီးခြားစီဖြစ်သည်။",
       s3StepsTitle: "📄 ပြည်ပစာရွက်စာတမ်း အဆင့် ၃ ဆင့်",
       s3Steps: [
         "အဆင့် ၁ · မိခင်နိုင်ငံမှ မိသားစုစာရင်း/လက်ထပ်စာချုပ် ထုတ်ယူခြင်း",
@@ -353,7 +353,7 @@
       s2AutoTitle: "💳 অটো-পে এবং রিফান্ড অ্যাকাউন্ট",
       s2AutoBody: "• অটো-পে-তে মাসে ২০০ ওন ছাড়। nhis.or.kr বা 1577-1000 (7) নম্বরে আবেদন করুন।",
       s3Title: "👨‍👩‍👧‍👦 পারিবারিক কাগজপত্রের নিয়ম",
-      s3Elig: "• স্বামী/স্ত্রী এবং ১৯ বছরের কম সন্তান (কোরিয়ায় একই ঠিকানা থাকতে হবে)।",
+      s3Elig: "• স্বামী/স্ত্রী এবং ১৯ বছরের কম সন্তান (কোরিয়ায় একই ঠিকানা থাকতে হবে)।\n• দ্রষ্টব্য: আঞ্চলিক বীমায় পরিবার একত্রীকরণ (세대합가) এবং কর্মজীবীর নির্ভরশীল সদস্য (피부양자) দুটি আলাদা নিয়ম।",
       s3StepsTitle: "📄 বিদেশী কাগজপত্রের ৩ ধাপ",
       s3Steps: [
         "ধাপ ১ · নিজ দেশ থেকে সনদ সংগ্রহ",
@@ -404,7 +404,7 @@
       s2AutoTitle: "💳 Avtomatik toʻlov va qaytarib olish hisob raqami",
       s2AutoBody: "• Avtomatik toʻlovda oyiga 200 von chegirma beriladi.\n• Ariza: nhis.or.kr, The건강보험 ilovasi, 1577-1000 (7-tugma) yoki NHIS boʻlimi.",
       s3Title: "👨‍👩‍👧‍👦 Oilani birlashtirish va hujjatlar talabi",
-      s3Elig: "• Qonuniy turmush oʻrtoq va 19 yoshga toʻlmagan bolalar (Koreyadagi yashash manzili bir xil boʻlishi shart).",
+      s3Elig: "• Qonuniy turmush oʻrtoq va 19 yoshga toʻlmagan bolalar (Koreyadagi yashash manzili bir xil boʻlishi shart).\n• Eslatma: Hududiy sugʻurta oilasini birlashtirish (세대합가) ishchi qaramogʻidagi aʼzo (피부양자) tartibidan alohida.",
       s3StepsTitle: "📄 Chet el hujjatlarini tayyorlashning 3 bosqichi",
       s3Steps: [
         "1-bosqich · Oʻz davlatidan olish: Nikoh yoki tugʻilganlik guvohnomasi (kamida 2 ta shaxsiy maʼlumot koʻrsatilgan).",
@@ -454,7 +454,7 @@
       s2AutoTitle: "💳 آٹو پے اور ریفنڈ اکاؤنٹ",
       s2AutoBody: "• آٹو پے پر ماہانہ 200 وون رعایت۔ nhis.or.kr، ایپ یا 1577-1000 (نمبر 7) پر درخواست دیں۔",
       s3Title: "👨‍👩‍👧‍👦 خاندانی شمولیت اور دستاویزات کے اصول",
-      s3Elig: "• قانونی شریک حیات اور 19 سال سے کم عمر بچے (کوریا میں رہائشی پتہ ایک ہونا ضروری ہے)۔",
+      s3Elig: "• قانونی شریک حیات اور 19 سال سے کم عمر بچے (کوریا میں رہائشی پتہ ایک ہونا ضروری ہے)۔\n• نوٹ: مقامی انشورنس میں خاندان کو یکجا کرنا (세대합가) اور ملازم کے زیر کفالت فرد (피부양자) دو الگ قوانین ہیں۔",
       s3StepsTitle: "📄 غیر ملکی دستاویزات کے 3 مراحل",
       s3Steps: [
         "مرحلہ 1 · اپنے ملک سے نکاح نامہ یا پیدائش کا سرٹیفکیٹ حاصل کریں۔",
